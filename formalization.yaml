@@ -1,0 +1,58 @@
+version: v0.4
+project:
+  name: A twisted order obstruction for the five-layer presentation of 12n846
+  description: For every positive number of copies of the displayed presentation, each admissible invariant form and stable self-annihilating subgroup admit an annihilating character whose localized first homology has nonzero order and no norm representative. The boundaries compose to zero and admissible data exist for every copy count. The result covers the algebraic obstruction in the concordance argument.
+  authors: [Zhonghan Wang]
+  responsible_maintainers: [Zhonghan Wang]
+  contact: wangzhonghan0311@gmail.com
+  license: Apache-2.0
+classification:
+  arxiv: [math.GT]
+  msc2020: [57K10, 57K18]
+sources:
+- title: The knot 12n846 has infinite topological concordance order
+  authors: [Zhonghan Wang]
+  type: paper
+  location: https://github.com/Wangzhonghan311/12n846/blob/b2edb84119033402850031dae188caffefce3d32/Wang_12n846_v1.0.0.pdf
+  relationship: formalizes
+  note: Version 1.0.0. The formal target is the algebraic obstruction applied in the paper.
+  license: CC-BY-4.0
+  author_endorsement: participated
+related_formalizations:
+- id: https://github.com/Wangzhonghan311/12n846/tree/b2edb84119033402850031dae188caffefce3d32/lean
+  relationship: builds-on
+  note: Reuses the algebraic development. The finite proof combines kernel computations on 140 representatives with a five-layer rotation argument and the comparison statements expose the order and the admissible data.
+status:
+  scope: The chain identity, existence of admissible data, and obstruction for all positive copy counts. The diagram identification, connected-sum interpretation, slicing obstruction and concordance laws remain external to these statements.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: manual
+    tool_setup: Research selection, direction, request for formal verification, and review and revision of the source manuscript.
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Proof construction, finite witnesses, implementation, Lean formalization and registry preparation.
+  notes: OpenAI Codex also drafted the source manuscript. The earlier manuscript underwent automated review including Google Gemini. The current interface and kernel computations are a subsequent development.
+fidelity:
+  divergences: The comparison starts from explicit algebraic data. A separate theorem in Paper.lean states the topological implication with named hypotheses. The three statement placeholders are confined to the independent Challenge module.
+review:
+  status: self-assessed
+  notes: Local checks and source comparison. The earlier manuscript review concerned the original release.
+alignment:
+  namespace: Knot846
+  statements:
+  - source: Five-layer twisted chain complex
+    lean: Knot846.chain_identity
+    module: Solution
+    status: proved
+  - source: Existence of the algebraic data for the pairing argument
+    lean: Knot846.admissible_exists
+    module: Solution
+    status: proved
+  - source: All-copy algebraic obstruction
+    lean: Knot846.order_obstruction
+    module: Solution
+    status: proved
+acknowledgements: Lean 4 and Mathlib.

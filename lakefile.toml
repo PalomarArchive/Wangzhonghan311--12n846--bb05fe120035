@@ -1,0 +1,461 @@
+name = "knot846"
+version = "0.1.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "4ff82958b7858075a295783dd7afde928a214438"
+
+[[lean_lib]]
+name = "Knot846"
+
+[[lean_lib]]
+name = "Paper"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Split"
+
+[[lean_lib]]
+name = "OddRoot"
+
+[[lean_lib]]
+name = "Anchors"
+
+[[lean_lib]]
+name = "Rotation"
+
+[[lean_lib]]
+name = "Coverage"
+
+[[lean_lib]]
+name = "Pair1"
+roots = ["Row1", "Row2"]
+moreLeanArgs = ["-j1"]
+needs = ["Bridge", "Anchors", "Coverage"]
+
+[[lean_lib]]
+name = "Pair2"
+roots = ["Row3", "Row4"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair1"]
+
+[[lean_lib]]
+name = "Pair3"
+roots = ["Row5", "Row6"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair2"]
+
+[[lean_lib]]
+name = "Pair4"
+roots = ["Row7", "Row8"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair3"]
+
+[[lean_lib]]
+name = "Pair5"
+roots = ["Row9", "Row10"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair4"]
+
+[[lean_lib]]
+name = "Pair6"
+roots = ["Row12", "Row13"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair5"]
+
+[[lean_lib]]
+name = "Pair7"
+roots = ["Row14", "Row15"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair6"]
+
+[[lean_lib]]
+name = "Pair8"
+roots = ["Row16", "Row17"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair7"]
+
+[[lean_lib]]
+name = "Pair9"
+roots = ["Row18", "Row19"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair8"]
+
+[[lean_lib]]
+name = "Pair10"
+roots = ["Row20", "Row21"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair9"]
+
+[[lean_lib]]
+name = "Pair11"
+roots = ["Row23", "Row24"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair10"]
+
+[[lean_lib]]
+name = "Pair12"
+roots = ["Row25", "Row26"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair11"]
+
+[[lean_lib]]
+name = "Pair13"
+roots = ["Row27", "Row28"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair12"]
+
+[[lean_lib]]
+name = "Pair14"
+roots = ["Row29", "Row30"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair13"]
+
+[[lean_lib]]
+name = "Pair15"
+roots = ["Row31", "Row32"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair14"]
+
+[[lean_lib]]
+name = "Pair16"
+roots = ["Row34", "Row35"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair15"]
+
+[[lean_lib]]
+name = "Pair17"
+roots = ["Row36", "Row37"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair16"]
+
+[[lean_lib]]
+name = "Pair18"
+roots = ["Row38", "Row39"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair17"]
+
+[[lean_lib]]
+name = "Pair19"
+roots = ["Row40", "Row41"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair18"]
+
+[[lean_lib]]
+name = "Pair20"
+roots = ["Row42", "Row43"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair19"]
+
+[[lean_lib]]
+name = "Pair21"
+roots = ["Row45", "Row46"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair20"]
+
+[[lean_lib]]
+name = "Pair22"
+roots = ["Row47", "Row48"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair21"]
+
+[[lean_lib]]
+name = "Pair23"
+roots = ["Row49", "Row50"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair22"]
+
+[[lean_lib]]
+name = "Pair24"
+roots = ["Row51", "Row52"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair23"]
+
+[[lean_lib]]
+name = "Pair25"
+roots = ["Row53", "Row54"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair24"]
+
+[[lean_lib]]
+name = "Pair26"
+roots = ["Row58", "Row60"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair25"]
+
+[[lean_lib]]
+name = "Pair27"
+roots = ["Row61", "Row63"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair26"]
+
+[[lean_lib]]
+name = "Pair28"
+roots = ["Row64", "Row69"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair27"]
+
+[[lean_lib]]
+name = "Pair29"
+roots = ["Row70", "Row72"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair28"]
+
+[[lean_lib]]
+name = "Pair30"
+roots = ["Row73", "Row74"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair29"]
+
+[[lean_lib]]
+name = "Pair31"
+roots = ["Row75", "Row76"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair30"]
+
+[[lean_lib]]
+name = "Pair32"
+roots = ["Row78", "Row80"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair31"]
+
+[[lean_lib]]
+name = "Pair33"
+roots = ["Row81", "Row82"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair32"]
+
+[[lean_lib]]
+name = "Pair34"
+roots = ["Row83", "Row84"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair33"]
+
+[[lean_lib]]
+name = "Pair35"
+roots = ["Row85", "Row86"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair34"]
+
+[[lean_lib]]
+name = "Pair36"
+roots = ["Row90", "Row91"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair35"]
+
+[[lean_lib]]
+name = "Pair37"
+roots = ["Row92", "Row93"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair36"]
+
+[[lean_lib]]
+name = "Pair38"
+roots = ["Row94", "Row96"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair37"]
+
+[[lean_lib]]
+name = "Pair39"
+roots = ["Row98", "Row101"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair38"]
+
+[[lean_lib]]
+name = "Pair40"
+roots = ["Row102", "Row104"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair39"]
+
+[[lean_lib]]
+name = "Pair41"
+roots = ["Row105", "Row106"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair40"]
+
+[[lean_lib]]
+name = "Pair42"
+roots = ["Row108", "Row113"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair41"]
+
+[[lean_lib]]
+name = "Pair43"
+roots = ["Row116", "Row120"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair42"]
+
+[[lean_lib]]
+name = "Pair44"
+roots = ["Row123", "Row125"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair43"]
+
+[[lean_lib]]
+name = "Pair45"
+roots = ["Row126", "Row128"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair44"]
+
+[[lean_lib]]
+name = "Pair46"
+roots = ["Row129", "Row131"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair45"]
+
+[[lean_lib]]
+name = "Pair47"
+roots = ["Row138", "Row140"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair46"]
+
+[[lean_lib]]
+name = "Pair48"
+roots = ["Row141", "Row145"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair47"]
+
+[[lean_lib]]
+name = "Pair49"
+roots = ["Row146", "Row148"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair48"]
+
+[[lean_lib]]
+name = "Pair50"
+roots = ["Row149", "Row152"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair49"]
+
+[[lean_lib]]
+name = "Pair51"
+roots = ["Row153", "Row156"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair50"]
+
+[[lean_lib]]
+name = "Pair52"
+roots = ["Row160", "Row161"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair51"]
+
+[[lean_lib]]
+name = "Pair53"
+roots = ["Row163", "Row169"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair52"]
+
+[[lean_lib]]
+name = "Pair54"
+roots = ["Row170", "Row172"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair53"]
+
+[[lean_lib]]
+name = "Pair55"
+roots = ["Row173", "Row179"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair54"]
+
+[[lean_lib]]
+name = "Pair56"
+roots = ["Row185", "Row193"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair55"]
+
+[[lean_lib]]
+name = "Pair57"
+roots = ["Row196", "Row202"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair56"]
+
+[[lean_lib]]
+name = "Pair58"
+roots = ["Row203", "Row208"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair57"]
+
+[[lean_lib]]
+name = "Pair59"
+roots = ["Row212", "Row216"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair58"]
+
+[[lean_lib]]
+name = "Pair60"
+roots = ["Row219", "Row225"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair59"]
+
+[[lean_lib]]
+name = "Pair61"
+roots = ["Row226", "Row235"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair60"]
+
+[[lean_lib]]
+name = "Pair62"
+roots = ["Row240", "Row247"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair61"]
+
+[[lean_lib]]
+name = "Pair63"
+roots = ["Row249", "Row250"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair62"]
+
+[[lean_lib]]
+name = "Pair64"
+roots = ["Row256", "Row259"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair63"]
+
+[[lean_lib]]
+name = "Pair65"
+roots = ["Row273", "Row279"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair64"]
+
+[[lean_lib]]
+name = "Pair66"
+roots = ["Row282", "Row290"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair65"]
+
+[[lean_lib]]
+name = "Pair67"
+roots = ["Row303", "Row306"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair66"]
+
+[[lean_lib]]
+name = "Pair68"
+roots = ["Row312", "Row359"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair67"]
+
+[[lean_lib]]
+name = "Pair69"
+roots = ["Row370", "Row423"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair68"]
+
+[[lean_lib]]
+name = "Pair70"
+roots = ["Row447", "Row480"]
+moreLeanArgs = ["-j1"]
+needs = ["Pair69"]
+
+[[lean_lib]]
+name = "FullTable"
